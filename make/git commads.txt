@@ -1,0 +1,22 @@
+git intall 
+window +r enter
+git version enter
+data git version win 12.55
+git config --global ubhsh.name
+                          .email"
+git config user.name
+confiration
+ -----------------------------------------------
+GitHub
+profile
+respo--> floder
+reporew-> new->name _>enter
+  
+comad
+echo "# game" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Parthiv-tech-git/game.git
+git push -u origin main
